@@ -9,9 +9,9 @@ import kotlin.system.measureNanoTime
 import kotlin.system.measureTimeMillis
 
 fun main() {
-    val startDay = 10
+    val startDay = 1
     val endDay = 12
-    val year = 2025
+    val year = 2026
     try {
         Files.createDirectory(Paths.get("./src/main/kotlin/_$year"))
     } catch (_: Exception) {
